@@ -1,4 +1,3 @@
-:::writing{variant="document" id="58321"}
 # Reti di Calcolatori – Laboratory Assignments
 
 **Student:** Yahya HG Nasrallah  
